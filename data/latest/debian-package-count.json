@@ -1,12 +1,12 @@
 {
   "architecture": "amd64",
-  "average_30d": 68826.07,
-  "average_365d": 68799.65,
+  "average_30d": 68826.2,
+  "average_365d": 68799.89,
   "category": "technology",
   "component": "main",
   "current_package_count": 68829,
   "data_status": "ok",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "diagnostics": {
     "api_attempts": 1,
     "compressed_bytes": 9679304,
@@ -631,6 +631,11 @@
     },
     {
       "date": "2026-11-29",
+      "source": "Official Debian repository Packages index",
+      "value": 68829
+    },
+    {
+      "date": "2026-11-30",
       "source": "Debian Packages index",
       "value": 68829
     }
