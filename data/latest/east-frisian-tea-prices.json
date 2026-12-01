@@ -1,13 +1,13 @@
 {
   "availability": "instock",
-  "average_30d": 1028.0,
-  "average_365d": 338.57,
+  "average_30d": 1022.33,
+  "average_365d": 343.81,
   "category": "society",
   "currency": "EUR",
-  "current_price": 699.0,
+  "current_price": 999.0,
   "data_status": "ok",
-  "date": "2026-11-30",
-  "date_utc": "2026-11-30",
+  "date": "2026-12-01",
+  "date_utc": "2026-12-01",
   "description": "Tracks the retail price development of a representative 500 g loose East Frisian black tea product over time. The observer is descriptive only and does not rate brands or product quality.",
   "diagnostics": {
     "api_attempts": 1,
@@ -17,7 +17,7 @@
     "currency": "EUR",
     "ean": "4008837201054",
     "fetch_url": "https://www.combi.de/buenting_tee_gruenpack_1101010007.html",
-    "fetched_at_utc": "2026-11-30T07:07:00.448243+00:00",
+    "fetched_at_utc": "2026-12-01T07:07:07.373090+00:00",
     "http_status": 200,
     "meta_fields_present": [
       "product:availability",
@@ -662,10 +662,15 @@
       "date": "2026-11-30",
       "source": "combi_product_meta",
       "value": 699.0
+    },
+    {
+      "date": "2026-12-01",
+      "source": "combi_product_meta",
+      "value": 999.0
     }
   ],
   "observed_changes": [
-    "Price is unchanged compared with the previous observation."
+    "Price increased compared with the previous observation."
   ],
   "observer": "east-frisian-tea-prices",
   "record_high": 1169.0,
@@ -673,7 +678,7 @@
   "source": "combi_product_meta",
   "source_url": "https://www.combi.de/buenting_tee_gruenpack_1101010007.html",
   "status": "ok",
-  "trend_delta": 0.0,
-  "trend_delta_percent": 0.0,
+  "trend_delta": 300.0,
+  "trend_delta_percent": 42.92,
   "unit": "EUR per 500 g loose tea"
 }
