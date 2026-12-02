@@ -1,11 +1,11 @@
 {
-  "average_30d": 162.49,
-  "average_365d": 159.98,
+  "average_30d": 162.5,
+  "average_365d": 160.0,
   "category": "technology",
   "current_size_bytes": 162692888,
   "current_size_mb": 162.69,
   "data_status": "ok",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "diagnostics": {
     "api_attempts": 1,
     "http_status": 200,
@@ -769,25 +769,25 @@
     },
     {
       "date": "2026-12-01",
+      "source": "kernel.org releases.json and tarball HEAD Content-Length",
+      "value": 162.69,
+      "version": "7.3.7"
+    },
+    {
+      "date": "2026-12-02",
       "source": "kernel.org",
       "value": 162.69,
       "version": "7.3.7"
     }
   ],
-  "observed_changes": [
-    {
-      "delta": 0.08,
-      "metric": "current_size_mb",
-      "unit": "MB"
-    }
-  ],
+  "observed_changes": [],
   "observer": "linux-kernel-size",
   "release_date": "2026-11-30",
   "source": "kernel.org releases.json and tarball HEAD Content-Length",
   "source_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz",
   "status": "ok",
-  "trend_delta": 0.08,
-  "trend_delta_percent": 0.05,
+  "trend_delta": 0.0,
+  "trend_delta_percent": 0.0,
   "unit": "MB",
   "version": "7.3.7"
 }
