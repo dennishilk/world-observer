@@ -1,15 +1,15 @@
 {
   "observer": "space-satellites",
   "category": "technology",
-  "date": "2026-12-02",
-  "collected_at_utc": "2026-12-02T00:00:03Z",
+  "date": "2026-12-03",
+  "collected_at_utc": "2026-12-03T04:00:03Z",
   "status": "ok",
   "data_status": "ok",
   "summary": {
     "groups_requested": 6,
     "groups_available": 6,
     "groups_unavailable_or_not_attempted": 0,
-    "freshest_selected_group_epoch_utc": "2026-12-01T14:00:01Z",
+    "freshest_selected_group_epoch_utc": "2026-12-03T00:49:39Z",
     "group_counts_are_memberships": true,
     "groups_may_overlap": true,
     "global_satellite_total_calculated": false
@@ -22,22 +22,22 @@
       "record_count": 18,
       "unique_catalog_ids": 18,
       "epoch_count": 18,
-      "mean_inclination_deg": 48.2415,
+      "mean_inclination_deg": 48.2416,
       "oldest_epoch_utc": "2026-11-29T14:30:28Z",
-      "newest_epoch_utc": "2026-12-01T07:54:03Z",
-      "median_epoch_age_hours": 22.14
+      "newest_epoch_utc": "2026-12-02T19:29:51Z",
+      "median_epoch_age_hours": 23.98
     },
     "starlink": {
       "label": "Starlink",
       "query_group": "STARLINK",
       "status": "ok",
-      "record_count": 11179,
-      "unique_catalog_ids": 11179,
-      "epoch_count": 11179,
-      "mean_inclination_deg": 57.232,
+      "record_count": 11178,
+      "unique_catalog_ids": 11178,
+      "epoch_count": 11178,
+      "mean_inclination_deg": 57.231,
       "oldest_epoch_utc": "2026-11-19T14:27:04Z",
-      "newest_epoch_utc": "2026-12-01T14:00:01Z",
-      "median_epoch_age_hours": 17.46
+      "newest_epoch_utc": "2026-12-03T00:49:39Z",
+      "median_epoch_age_hours": 22.14
     },
     "oneweb": {
       "label": "OneWeb",
@@ -46,10 +46,10 @@
       "record_count": 651,
       "unique_catalog_ids": 651,
       "epoch_count": 651,
-      "mean_inclination_deg": 87.904,
-      "oldest_epoch_utc": "2026-11-27T23:14:33Z",
-      "newest_epoch_utc": "2026-12-01T14:00:01Z",
-      "median_epoch_age_hours": 31.07
+      "mean_inclination_deg": 87.9039,
+      "oldest_epoch_utc": "2026-11-29T07:45:34Z",
+      "newest_epoch_utc": "2026-12-02T14:00:01Z",
+      "median_epoch_age_hours": 18.76
     },
     "gps_ops": {
       "label": "GPS Operational",
@@ -59,9 +59,9 @@
       "unique_catalog_ids": 32,
       "epoch_count": 32,
       "mean_inclination_deg": 55.0278,
-      "oldest_epoch_utc": "2026-11-30T04:01:02Z",
-      "newest_epoch_utc": "2026-12-01T12:00:01Z",
-      "median_epoch_age_hours": 20.49
+      "oldest_epoch_utc": "2026-12-01T05:12:18Z",
+      "newest_epoch_utc": "2026-12-02T12:39:42Z",
+      "median_epoch_age_hours": 25.53
     },
     "galileo": {
       "label": "Galileo",
@@ -71,9 +71,9 @@
       "unique_catalog_ids": 32,
       "epoch_count": 32,
       "mean_inclination_deg": 55.3847,
-      "oldest_epoch_utc": "2026-11-28T17:16:51Z",
-      "newest_epoch_utc": "2026-12-01T12:07:41Z",
-      "median_epoch_age_hours": 24.76
+      "oldest_epoch_utc": "2026-11-30T05:10:30Z",
+      "newest_epoch_utc": "2026-12-02T11:44:53Z",
+      "median_epoch_age_hours": 32.95
     },
     "cubesat": {
       "label": "CubeSats",
@@ -83,9 +83,9 @@
       "unique_catalog_ids": 85,
       "epoch_count": 85,
       "mean_inclination_deg": 90.0929,
-      "oldest_epoch_utc": "2026-11-28T16:31:26Z",
-      "newest_epoch_utc": "2026-12-01T13:02:53Z",
-      "median_epoch_age_hours": 15.66
+      "oldest_epoch_utc": "2026-11-29T14:30:28Z",
+      "newest_epoch_utc": "2026-12-02T13:10:34Z",
+      "median_epoch_age_hours": 18.66
     }
   },
   "source": {
@@ -117,7 +117,7 @@
         "status": "ok",
         "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=STATIONS&FORMAT=CSV",
         "http_status": 200,
-        "bytes": 2927,
+        "bytes": 2940,
         "record_count": 18
       },
       {
@@ -125,15 +125,15 @@
         "status": "ok",
         "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=STARLINK&FORMAT=CSV",
         "http_status": 200,
-        "bytes": 1682767,
-        "record_count": 11179
+        "bytes": 1685928,
+        "record_count": 11178
       },
       {
         "group": "ONEWEB",
         "status": "ok",
         "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=ONEWEB&FORMAT=CSV",
         "http_status": 200,
-        "bytes": 95910,
+        "bytes": 94798,
         "record_count": 651
       },
       {
@@ -141,7 +141,7 @@
         "status": "ok",
         "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=GPS-OPS&FORMAT=CSV",
         "http_status": 200,
-        "bytes": 4837,
+        "bytes": 4845,
         "record_count": 32
       },
       {
@@ -149,7 +149,7 @@
         "status": "ok",
         "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=GALILEO&FORMAT=CSV",
         "http_status": 200,
-        "bytes": 4852,
+        "bytes": 4846,
         "record_count": 32
       },
       {
@@ -1140,6 +1140,15 @@
       "date": "2026-12-02",
       "stations_records": 18,
       "starlink_records": 11179,
+      "oneweb_records": 651,
+      "gps_ops_records": 32,
+      "galileo_records": 32,
+      "cubesat_records": 85
+    },
+    {
+      "date": "2026-12-03",
+      "stations_records": 18,
+      "starlink_records": 11178,
       "oneweb_records": 651,
       "gps_ops_records": 32,
       "galileo_records": 32,
