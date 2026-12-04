@@ -1,6 +1,6 @@
 {
   "observer": "traceroute-to-nowhere",
-  "date_utc": "2026-12-03",
+  "date_utc": "2026-12-04",
   "data_status": "ok",
   "anchors": {
     "count": 8
@@ -18,8 +18,8 @@
       "std": 0.0
     },
     "median_last_replied_hop": {
-      "mean": 6.183333,
-      "std": 0.651707
+      "mean": 6.166667,
+      "std": 0.662487
     }
   },
   "significance": {

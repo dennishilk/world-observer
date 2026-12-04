@@ -1,6 +1,6 @@
 {
   "observer": "dns-time-to-answer-index",
-  "timestamp": "2026-12-03T07:06:55.545874+00:00",
+  "timestamp": "2026-12-04T07:07:05.338217+00:00",
   "targets": [
     {
       "name": "Cloudflare",
@@ -8,12 +8,12 @@
       "queries": {
         "A": {
           "status": "success",
-          "query_ms": 10.87,
+          "query_ms": 10.19,
           "error": null
         },
         "AAAA": {
           "status": "success",
-          "query_ms": 9.55,
+          "query_ms": 9.81,
           "error": null
         }
       }
@@ -24,12 +24,12 @@
       "queries": {
         "A": {
           "status": "success",
-          "query_ms": 8.98,
+          "query_ms": 9.28,
           "error": null
         },
         "AAAA": {
           "status": "success",
-          "query_ms": 8.73,
+          "query_ms": 8.48,
           "error": null
         }
       }
@@ -40,7 +40,7 @@
       "queries": {
         "A": {
           "status": "success",
-          "query_ms": 7.92,
+          "query_ms": 9.49,
           "error": null
         },
         "AAAA": {
@@ -55,7 +55,7 @@
     "total_queries": 6,
     "successful": 6,
     "timeouts": 0,
-    "avg_query_ms": 9.1
+    "avg_query_ms": 9.3
   },
   "notes": "Sequential DNS A and AAAA lookups with a conservative timeout. No answers, resolver identities, or TTL values are stored.",
   "data_status": "ok",
