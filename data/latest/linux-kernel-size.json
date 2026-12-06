@@ -1,11 +1,11 @@
 {
-  "average_30d": 162.52,
-  "average_365d": 160.07,
+  "average_30d": 162.53,
+  "average_365d": 160.09,
   "category": "technology",
-  "current_size_bytes": 162692888,
-  "current_size_mb": 162.69,
+  "current_size_bytes": 162697748,
+  "current_size_mb": 162.7,
   "data_status": "ok",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "diagnostics": {
     "api_attempts": 1,
     "http_status": 200,
@@ -13,20 +13,20 @@
     "retries": 0,
     "tarball_head_attempts": [
       {
-        "content_length": 162692888,
+        "content_length": 162697748,
         "head": {
-          "content_length": 162692888,
+          "content_length": 162697748,
           "http_status": 200
         },
         "http_status": 200,
         "moniker": "stable",
-        "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz",
-        "version": "7.3.7"
+        "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
+        "version": "7.3.8"
       }
     ],
-    "tarball_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz"
+    "tarball_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz"
   },
-  "historical_max": 162.69,
+  "historical_max": 162.7,
   "historical_min": 126.82,
   "history": [
     {
@@ -793,19 +793,31 @@
     },
     {
       "date": "2026-12-05",
-      "source": "kernel.org",
+      "source": "kernel.org releases.json and tarball HEAD Content-Length",
       "value": 162.69,
       "version": "7.3.7"
+    },
+    {
+      "date": "2026-12-06",
+      "source": "kernel.org",
+      "value": 162.7,
+      "version": "7.3.8"
     }
   ],
-  "observed_changes": [],
+  "observed_changes": [
+    {
+      "delta": 0.01,
+      "metric": "current_size_mb",
+      "unit": "MB"
+    }
+  ],
   "observer": "linux-kernel-size",
-  "release_date": "2026-11-30",
+  "release_date": "2026-12-06",
   "source": "kernel.org releases.json and tarball HEAD Content-Length",
-  "source_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz",
+  "source_url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
   "status": "ok",
-  "trend_delta": 0.0,
-  "trend_delta_percent": 0.0,
+  "trend_delta": 0.01,
+  "trend_delta_percent": 0.01,
   "unit": "MB",
-  "version": "7.3.7"
+  "version": "7.3.8"
 }
