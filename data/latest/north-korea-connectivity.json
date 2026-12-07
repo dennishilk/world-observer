@@ -1,20 +1,20 @@
 {
   "status": "ok",
   "observer": "north-korea-connectivity",
-  "date_utc": "2026-12-06",
+  "date_utc": "2026-12-07",
   "data_status": "partial",
   "connectivity_state": "partial",
   "layers": {
     "dns": {
-      "success_rate": 0.1667,
-      "mean_latency_ms": 1616.88,
-      "probe_count": 6,
-      "data_completeness": 0.75
+      "success_rate": 0.2,
+      "mean_latency_ms": 1566.79,
+      "probe_count": 5,
+      "data_completeness": 0.625
     },
     "tcp": {
-      "success_rate": 0.2667,
-      "probe_count": 15,
-      "data_completeness": 0.625
+      "success_rate": 0.1667,
+      "probe_count": 12,
+      "data_completeness": 0.5
     },
     "icmp": {
       "success_rate": 0.0,
@@ -34,13 +34,13 @@
   },
   "baseline_30d": {
     "dns_success_rate": {
-      "mean": 0.148183,
-      "stddev": 0.112593,
+      "mean": 0.15374,
+      "stddev": 0.109206,
       "samples": 30
     },
     "tcp_success_rate": {
-      "mean": 0.213183,
-      "stddev": 0.049309,
+      "mean": 0.216517,
+      "stddev": 0.049434,
       "samples": 30
     },
     "icmp_success_rate": {
@@ -75,17 +75,17 @@
     "details": {
       "metrics": {
         "dns_success_rate": {
-          "value": 0.1667,
-          "mean_30d": 0.148183,
-          "stddev_30d": 0.112593,
-          "zscore": 0.1645,
+          "value": 0.2,
+          "mean_30d": 0.15374,
+          "stddev_30d": 0.109206,
+          "zscore": 0.4236,
           "triggered": false
         },
         "tcp_success_rate": {
-          "value": 0.2667,
-          "mean_30d": 0.213183,
-          "stddev_30d": 0.049309,
-          "zscore": 1.0853,
+          "value": 0.1667,
+          "mean_30d": 0.216517,
+          "stddev_30d": 0.049434,
+          "zscore": -1.0077,
           "triggered": false
         },
         "icmp_success_rate": {
@@ -136,14 +136,14 @@
     }
   },
   "diagnostics": {
-    "api_attempts": 31,
+    "api_attempts": 27,
     "retries": 0,
     "http_status": null,
-    "probes_attempted": 31,
-    "probes_succeeded": 5,
-    "probes_failed": 26,
-    "timeouts": 6,
-    "duration_s": 60.044,
+    "probes_attempted": 27,
+    "probes_succeeded": 3,
+    "probes_failed": 24,
+    "timeouts": 5,
+    "duration_s": 62.058,
     "budget_s": 60.0,
     "budget_exhausted": true
   }
