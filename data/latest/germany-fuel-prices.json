@@ -1,53 +1,53 @@
 {
   "observer": "germany-fuel-prices",
   "category": "society",
-  "date": "2026-12-07",
-  "date_utc": "2026-12-07",
+  "date": "2026-12-08",
+  "date_utc": "2026-12-08",
   "status": "ok",
   "data_status": "ok",
   "source": "public fuel average page",
   "fuels": {
     "benzin": {
       "label": "Super E5",
-      "current_price": 1.93,
-      "average_30d": 1.957,
-      "average_365d": 2.162,
+      "current_price": 1.92,
+      "average_30d": 1.951,
+      "average_365d": 2.16,
       "record_low": 1.9,
       "record_high": 2.37,
       "historical_min": 1.9,
       "historical_max": 2.37,
-      "last_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-08",
       "status": "ok",
       "data_status": "ok",
       "observed_changes": [
-        "Price increased compared with the previous observation.",
+        "Price decreased compared with the previous observation.",
         "Price is below the 30-day average.",
         "Price is below the observed record high."
       ],
-      "trend_delta": 0.01,
-      "trend_delta_percent": 0.52,
-      "compared_with_365d_percent": -10.73
+      "trend_delta": -0.01,
+      "trend_delta_percent": -0.52,
+      "compared_with_365d_percent": -11.11
     },
     "diesel": {
       "label": "Diesel",
-      "current_price": 2.1,
-      "average_30d": 2.196,
-      "average_365d": 2.235,
+      "current_price": 2.09,
+      "average_30d": 2.191,
+      "average_365d": 2.233,
       "record_low": 1.86,
       "record_high": 2.47,
       "historical_min": 1.86,
       "historical_max": 2.47,
-      "last_seen_date": "2026-12-07",
+      "last_seen_date": "2026-12-08",
       "status": "ok",
       "data_status": "ok",
       "observed_changes": [
-        "Price increased compared with the previous observation.",
+        "Price decreased compared with the previous observation.",
         "Price is below the 30-day average.",
         "Price is below the observed record high."
       ],
-      "trend_delta": 0.01,
-      "trend_delta_percent": 0.48,
-      "compared_with_365d_percent": -6.04
+      "trend_delta": -0.01,
+      "trend_delta_percent": -0.48,
+      "compared_with_365d_percent": -6.4
     }
   },
   "supported_fuel_types": {
@@ -59,7 +59,7 @@
     "source": "www.ndr.de",
     "primary_source": "www.ndr.de",
     "fetch_url": "https://www.ndr.de/nachrichten/info/spritpreise-aktuell-so-entwickeln-sich-benzin-und-dieselpreise%2Cspritpreise-128.html",
-    "fetched_at_utc": "2026-12-07T07:07:05.472459Z",
+    "fetched_at_utc": "2026-12-08T07:07:07.394886Z",
     "parse_status": "ok",
     "fallback_used": false,
     "api_attempts": 1,
@@ -67,7 +67,7 @@
     "http_status": 200,
     "missing_fuels_after_primary": [],
     "priced_fuel_count": 2,
-    "daily_state_history_count": 255,
+    "daily_state_history_count": 257,
     "daily_state_history_dates": [
       "2026-07-01",
       "2026-07-02",
@@ -199,7 +199,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ],
     "state_history_note": "Trend calculations use repository state snapshots as recorded; prices absent from state/import history are not reconstructed."
   }
