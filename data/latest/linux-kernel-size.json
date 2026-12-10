@@ -1,11 +1,11 @@
 {
-  "average_30d": 162.56,
-  "average_365d": 160.15,
+  "average_30d": 162.57,
+  "average_365d": 160.17,
   "category": "technology",
   "current_size_bytes": 162697748,
   "current_size_mb": 162.7,
   "data_status": "ok",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "diagnostics": {
     "api_attempts": 1,
     "http_status": 200,
@@ -817,6 +817,12 @@
     },
     {
       "date": "2026-12-09",
+      "source": "kernel.org releases.json and tarball HEAD Content-Length",
+      "value": 162.7,
+      "version": "7.3.8"
+    },
+    {
+      "date": "2026-12-10",
       "source": "kernel.org",
       "value": 162.7,
       "version": "7.3.8"
