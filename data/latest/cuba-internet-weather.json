@@ -1,6 +1,6 @@
 {
   "observer": "cuba-internet-weather",
-  "timestamp": "2026-12-10T07:06:57.966818+00:00",
+  "timestamp": "2026-12-11T07:06:54.209431+00:00",
   "targets": [
     {
       "name": "Cuba government portal",
@@ -22,7 +22,7 @@
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 457.81,
+          "query_ms": 9.36,
           "error": null
         }
       }
@@ -34,20 +34,20 @@
         "sent": 4,
         "received": 4,
         "loss_percent": 0.0,
-        "rtt_min_ms": 220.75,
-        "rtt_avg_ms": 220.886,
-        "rtt_max_ms": 221.017,
+        "rtt_min_ms": 226.827,
+        "rtt_avg_ms": 226.982,
+        "rtt_max_ms": 227.204,
         "error": null
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 424.74,
+        "connect_ms": 422.51,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 217.92,
+          "query_ms": 200.82,
           "error": null
         }
       }
@@ -59,20 +59,20 @@
         "sent": 4,
         "received": 4,
         "loss_percent": 0.0,
-        "rtt_min_ms": 214.971,
-        "rtt_avg_ms": 215.024,
-        "rtt_max_ms": 215.127,
+        "rtt_min_ms": 213.215,
+        "rtt_avg_ms": 213.336,
+        "rtt_max_ms": 213.501,
         "error": null
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 604.5,
+        "connect_ms": 1032.91,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 373.71,
+          "query_ms": 9.12,
           "error": null
         }
       }
@@ -91,13 +91,13 @@
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 180.3,
+        "connect_ms": 185.18,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 9.22,
+          "query_ms": 8.58,
           "error": null
         }
       }
@@ -109,20 +109,20 @@
         "sent": 4,
         "received": 4,
         "loss_percent": 0.0,
-        "rtt_min_ms": 214.924,
-        "rtt_avg_ms": 214.997,
-        "rtt_max_ms": 215.1,
+        "rtt_min_ms": 213.237,
+        "rtt_avg_ms": 213.342,
+        "rtt_max_ms": 213.489,
         "error": null
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 593.08,
+        "connect_ms": 1405.64,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 351.86,
+          "query_ms": 825.26,
           "error": null
         }
       }
@@ -134,20 +134,20 @@
         "sent": 4,
         "received": 4,
         "loss_percent": 0.0,
-        "rtt_min_ms": 215.511,
-        "rtt_avg_ms": 215.678,
-        "rtt_max_ms": 215.9,
+        "rtt_min_ms": 219.192,
+        "rtt_avg_ms": 219.294,
+        "rtt_max_ms": 219.555,
         "error": null
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 753.19,
+        "connect_ms": 612.09,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 8.82,
+          "query_ms": 792.76,
           "error": null
         }
       }

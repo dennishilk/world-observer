@@ -1,6 +1,6 @@
 {
   "observer": "area51-reachability",
-  "date_utc": "2026-12-10",
+  "date_utc": "2026-12-11",
   "data_status": "partial",
   "bucket_minutes": 15,
   "bbox": {
@@ -11,40 +11,40 @@
   },
   "bucket_count": 1,
   "au": {
-    "janet_like": 23,
-    "other": 1,
-    "total": 24
+    "janet_like": 22,
+    "other": 11,
+    "total": 33
   },
   "baseline_30d": {
     "janet_like": {
-      "mean": 35.7333,
-      "std": 11.9998,
-      "effective_std": 11.9998
+      "mean": 35.0,
+      "std": 12.083,
+      "effective_std": 12.083
     },
     "other": {
-      "mean": 9.5,
-      "std": 3.4521,
-      "effective_std": 3.4521
+      "mean": 9.2333,
+      "std": 3.7743,
+      "effective_std": 3.7743
     },
     "total": {
-      "mean": 45.2333,
-      "std": 14.331,
-      "effective_std": 14.331
+      "mean": 44.2333,
+      "std": 14.7257,
+      "effective_std": 14.7257
     }
   },
   "significance": {
     "sigma_mult": 2.0,
     "janet_like": {
       "is_significant": false,
-      "z": -1.0611
+      "z": -1.0759
     },
     "other": {
       "is_significant": false,
-      "z": -2.4623
+      "z": 0.4681
     },
     "total": {
       "is_significant": false,
-      "z": -1.4816
+      "z": -0.7628
     },
     "any_significant": false
   },

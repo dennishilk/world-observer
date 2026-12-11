@@ -1,140 +1,140 @@
 {
   "observer": "dns-tta-stress-index",
-  "date_utc": "2026-12-10",
+  "date_utc": "2026-12-11",
   "data_status": "ok",
   "countries": [
     {
       "country": "US",
-      "tta_mean_ms": 37.75,
-      "tta_p95_ms": 45.3,
+      "tta_mean_ms": 33.68,
+      "tta_p95_ms": 40.09,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 5.19,
+      "jitter_ms": 3.75,
       "probe_count": 12,
-      "dns_stress_score": 0.031615,
+      "dns_stress_score": 0.027136,
       "baseline_30d": {
-        "mean": 0.032094,
-        "std": 0.004841
+        "mean": 0.031964,
+        "std": 0.0048
       },
-      "z": -0.098946,
+      "z": -1.005833,
       "is_significant": false
     },
     {
       "country": "DE",
-      "tta_mean_ms": 33.3,
-      "tta_p95_ms": 37.46,
+      "tta_mean_ms": 32.3,
+      "tta_p95_ms": 34.83,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 2.53,
+      "jitter_ms": 1.63,
       "probe_count": 12,
-      "dns_stress_score": 0.024382,
+      "dns_stress_score": 0.021947,
       "baseline_30d": {
-        "mean": 0.025836,
-        "std": 0.005209
+        "mean": 0.025104,
+        "std": 0.003558
       },
-      "z": -0.279132,
+      "z": -0.887296,
       "is_significant": false
     },
     {
       "country": "BR",
-      "tta_mean_ms": 33.33,
-      "tta_p95_ms": 40.79,
+      "tta_mean_ms": 31.28,
+      "tta_p95_ms": 33.95,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 3.76,
+      "jitter_ms": 1.61,
       "probe_count": 12,
-      "dns_stress_score": 0.027554,
+      "dns_stress_score": 0.021414,
       "baseline_30d": {
-        "mean": 0.026979,
-        "std": 0.007005
+        "mean": 0.026949,
+        "std": 0.007001
       },
-      "z": 0.082084,
+      "z": -0.790601,
       "is_significant": false
     },
     {
       "country": "IN",
-      "tta_mean_ms": 35.16,
-      "tta_p95_ms": 50.16,
+      "tta_mean_ms": 32.27,
+      "tta_p95_ms": 36.56,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 8.25,
+      "jitter_ms": 2.24,
       "probe_count": 12,
-      "dns_stress_score": 0.03751,
+      "dns_stress_score": 0.023567,
       "baseline_30d": {
-        "mean": 0.027636,
-        "std": 0.005257
+        "mean": 0.028006,
+        "std": 0.00554
       },
-      "z": 1.878258,
+      "z": -0.801264,
       "is_significant": false
     },
     {
       "country": "ZA",
-      "tta_mean_ms": 25.27,
-      "tta_p95_ms": 36.59,
+      "tta_mean_ms": 25.93,
+      "tta_p95_ms": 37.32,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 7.21,
+      "jitter_ms": 7.07,
       "probe_count": 12,
-      "dns_stress_score": 0.028554,
+      "dns_stress_score": 0.02884,
       "baseline_30d": {
-        "mean": 0.030289,
-        "std": 0.008466
+        "mean": 0.030146,
+        "std": 0.008458
       },
-      "z": -0.204937,
+      "z": -0.15441,
       "is_significant": false
     },
     {
       "country": "JP",
-      "tta_mean_ms": 21.02,
-      "tta_p95_ms": 23.98,
+      "tta_mean_ms": 28.27,
+      "tta_p95_ms": 60.66,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 1.84,
+      "jitter_ms": 23.71,
       "probe_count": 12,
-      "dns_stress_score": 0.015828,
+      "dns_stress_score": 0.059095,
       "baseline_30d": {
-        "mean": 0.016549,
-        "std": 0.002936
+        "mean": 0.016574,
+        "std": 0.002927
       },
-      "z": -0.245572,
-      "is_significant": false
+      "z": 14.527161,
+      "is_significant": true
     },
     {
       "country": "AU",
-      "tta_mean_ms": 20.6,
-      "tta_p95_ms": 22.96,
+      "tta_mean_ms": 30.82,
+      "tta_p95_ms": 41.78,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 1.35,
+      "jitter_ms": 7.81,
       "probe_count": 12,
-      "dns_stress_score": 0.014743,
+      "dns_stress_score": 0.032182,
       "baseline_30d": {
-        "mean": 0.01718,
-        "std": 0.002614
+        "mean": 0.017166,
+        "std": 0.002626
       },
-      "z": -0.932288,
-      "is_significant": false
+      "z": 5.718203,
+      "is_significant": true
     },
     {
       "country": "CA",
-      "tta_mean_ms": 21.04,
-      "tta_p95_ms": 26.13,
+      "tta_mean_ms": 24.7,
+      "tta_p95_ms": 36.18,
       "timeout_rate": 0.0,
       "success_rate": 1.0,
-      "jitter_ms": 2.71,
+      "jitter_ms": 5.75,
       "probe_count": 12,
-      "dns_stress_score": 0.017952,
+      "dns_stress_score": 0.026855,
       "baseline_30d": {
-        "mean": 0.015899,
-        "std": 0.001422
+        "mean": 0.015949,
+        "std": 0.001466
       },
-      "z": 1.443741,
-      "is_significant": false
+      "z": 7.439291,
+      "is_significant": true
     }
   ],
   "summary_stats": {
     "countries_evaluated": 8,
-    "significant_count": 0,
+    "significant_count": 3,
     "mass_event": false
   },
   "diagnostics": {
@@ -143,12 +143,16 @@
     "retries": 0,
     "timeouts": 0,
     "failures": 0,
-    "duration_s": 2.789,
+    "duration_s": 2.945,
     "http_status": null
   },
   "significance": {
     "sigma_mult": 2.0,
-    "any_significant": false,
-    "triggers": []
+    "any_significant": true,
+    "triggers": [
+      "z>2.0 (AU=5.72)",
+      "z>2.0 (CA=7.44)",
+      "z>2.0 (JP=14.53)"
+    ]
   }
 }
