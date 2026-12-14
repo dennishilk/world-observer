@@ -1,8 +1,8 @@
 {
   "observer": "germany-fuel-prices",
   "category": "society",
-  "date": "2026-12-13",
-  "date_utc": "2026-12-13",
+  "date": "2026-12-14",
+  "date_utc": "2026-12-14",
   "status": "ok",
   "data_status": "ok",
   "source": "public fuel average page",
@@ -10,13 +10,13 @@
     "benzin": {
       "label": "Super E5",
       "current_price": 1.9,
-      "average_30d": 1.925,
-      "average_365d": 2.151,
+      "average_30d": 1.92,
+      "average_365d": 2.149,
       "record_low": 1.9,
       "record_high": 2.37,
       "historical_min": 1.9,
       "historical_max": 2.37,
-      "last_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-14",
       "status": "ok",
       "data_status": "ok",
       "observed_changes": [
@@ -26,18 +26,18 @@
       ],
       "trend_delta": 0.0,
       "trend_delta_percent": 0.0,
-      "compared_with_365d_percent": -11.67
+      "compared_with_365d_percent": -11.59
     },
     "diesel": {
       "label": "Diesel",
       "current_price": 2.06,
-      "average_30d": 2.167,
-      "average_365d": 2.228,
+      "average_30d": 2.163,
+      "average_365d": 2.226,
       "record_low": 1.86,
       "record_high": 2.47,
       "historical_min": 1.86,
       "historical_max": 2.47,
-      "last_seen_date": "2026-12-13",
+      "last_seen_date": "2026-12-14",
       "status": "ok",
       "data_status": "ok",
       "observed_changes": [
@@ -47,7 +47,7 @@
       ],
       "trend_delta": 0.0,
       "trend_delta_percent": 0.0,
-      "compared_with_365d_percent": -7.54
+      "compared_with_365d_percent": -7.46
     }
   },
   "supported_fuel_types": {
@@ -59,7 +59,7 @@
     "source": "www.ndr.de",
     "primary_source": "www.ndr.de",
     "fetch_url": "https://www.ndr.de/nachrichten/info/spritpreise-aktuell-so-entwickeln-sich-benzin-und-dieselpreise%2Cspritpreise-128.html",
-    "fetched_at_utc": "2026-12-13T07:07:32.251739Z",
+    "fetched_at_utc": "2026-12-14T07:07:08.581962Z",
     "parse_status": "ok",
     "fallback_used": false,
     "api_attempts": 1,
@@ -67,7 +67,7 @@
     "http_status": 200,
     "missing_fuels_after_primary": [],
     "priced_fuel_count": 2,
-    "daily_state_history_count": 267,
+    "daily_state_history_count": 269,
     "daily_state_history_dates": [
       "2026-07-01",
       "2026-07-02",
@@ -205,7 +205,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "state_history_note": "Trend calculations use repository state snapshots as recorded; prices absent from state/import history are not reconstructed."
   }

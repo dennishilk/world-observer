@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "observer": "north-korea-connectivity",
-  "date_utc": "2026-12-13",
+  "date_utc": "2026-12-14",
   "data_status": "partial",
   "connectivity_state": "partial",
   "layers": {
@@ -12,9 +12,9 @@
       "data_completeness": 0.625
     },
     "tcp": {
-      "success_rate": 0.1667,
-      "probe_count": 12,
-      "data_completeness": 0.5
+      "success_rate": 0.2667,
+      "probe_count": 15,
+      "data_completeness": 0.625
     },
     "icmp": {
       "success_rate": 0.0,
@@ -23,8 +23,8 @@
     },
     "tls": {
       "success_rate": 0.0,
-      "probe_count": 4,
-      "data_completeness": 0.5
+      "probe_count": 5,
+      "data_completeness": 0.625
     }
   },
   "time_to_silence": {
@@ -34,8 +34,8 @@
   },
   "baseline_30d": {
     "dns_success_rate": {
-      "mean": 0.13485,
-      "stddev": 0.105441,
+      "mean": 0.128183,
+      "stddev": 0.107415,
       "samples": 30
     },
     "tcp_success_rate": {
@@ -76,16 +76,16 @@
       "metrics": {
         "dns_success_rate": {
           "value": 0.0,
-          "mean_30d": 0.13485,
-          "stddev_30d": 0.105441,
-          "zscore": -1.2789,
+          "mean_30d": 0.128183,
+          "stddev_30d": 0.107415,
+          "zscore": -1.1933,
           "triggered": false
         },
         "tcp_success_rate": {
-          "value": 0.1667,
+          "value": 0.2667,
           "mean_30d": 0.208613,
           "stddev_30d": 0.055088,
-          "zscore": -0.7608,
+          "zscore": 1.0544,
           "triggered": false
         },
         "icmp_success_rate": {
@@ -136,14 +136,14 @@
     }
   },
   "diagnostics": {
-    "api_attempts": 26,
+    "api_attempts": 30,
     "retries": 0,
     "http_status": null,
-    "probes_attempted": 26,
-    "probes_succeeded": 2,
-    "probes_failed": 24,
-    "timeouts": 7,
-    "duration_s": 60.523,
+    "probes_attempted": 30,
+    "probes_succeeded": 4,
+    "probes_failed": 26,
+    "timeouts": 6,
+    "duration_s": 60.28,
     "budget_s": 60.0,
     "budget_exhausted": true
   }

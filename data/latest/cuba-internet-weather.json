@@ -1,6 +1,6 @@
 {
   "observer": "cuba-internet-weather",
-  "timestamp": "2026-12-13T07:07:22.738005+00:00",
+  "timestamp": "2026-12-14T07:06:58.514769+00:00",
   "targets": [
     {
       "name": "Cuba government portal",
@@ -22,7 +22,7 @@
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 188.75,
+          "query_ms": 219.58,
           "error": null
         }
       }
@@ -32,22 +32,22 @@
       "host": "www.etecsa.cu",
       "ping": {
         "sent": 4,
-        "received": 0,
-        "loss_percent": 100.0,
-        "rtt_min_ms": null,
-        "rtt_avg_ms": null,
-        "rtt_max_ms": null,
-        "error": "Ping failed"
+        "received": 4,
+        "loss_percent": 0.0,
+        "rtt_min_ms": 227.331,
+        "rtt_avg_ms": 227.427,
+        "rtt_max_ms": 227.573,
+        "error": null
       },
       "tcp_443": {
-        "ok": false,
-        "connect_ms": null,
-        "error": "timed out"
+        "ok": true,
+        "connect_ms": 423.81,
+        "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 166.01,
+          "query_ms": 195.58,
           "error": null
         }
       }
@@ -57,22 +57,22 @@
       "host": "www.granma.cu",
       "ping": {
         "sent": 4,
-        "received": 0,
-        "loss_percent": 100.0,
-        "rtt_min_ms": null,
-        "rtt_avg_ms": null,
-        "rtt_max_ms": null,
-        "error": "Ping failed"
+        "received": 4,
+        "loss_percent": 0.0,
+        "rtt_min_ms": 221.705,
+        "rtt_avg_ms": 221.826,
+        "rtt_max_ms": 222.028,
+        "error": null
       },
       "tcp_443": {
-        "ok": false,
-        "connect_ms": null,
-        "error": "timed out"
+        "ok": true,
+        "connect_ms": 416.56,
+        "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 2164.71,
+          "query_ms": 826.52,
           "error": null
         }
       }
@@ -91,13 +91,13 @@
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 178.66,
+        "connect_ms": 1205.16,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 8.57,
+          "query_ms": 10.04,
           "error": null
         }
       }
@@ -107,23 +107,23 @@
       "host": "www.juventudrebelde.cu",
       "ping": {
         "sent": 4,
-        "received": 0,
-        "loss_percent": 100.0,
-        "rtt_min_ms": null,
-        "rtt_avg_ms": null,
-        "rtt_max_ms": null,
-        "error": "Ping failed"
+        "received": 4,
+        "loss_percent": 0.0,
+        "rtt_min_ms": 221.589,
+        "rtt_avg_ms": 221.749,
+        "rtt_max_ms": 221.973,
+        "error": null
       },
       "tcp_443": {
-        "ok": false,
-        "connect_ms": null,
-        "error": "timed out"
+        "ok": true,
+        "connect_ms": 413.6,
+        "error": null
       },
       "dns": {
         "a": {
-          "status": "timeout",
-          "query_ms": null,
-          "error": "DNS lookup timed out"
+          "status": "answer",
+          "query_ms": 851.39,
+          "error": null
         }
       }
     },
@@ -132,22 +132,22 @@
       "host": "www.radiohc.cu",
       "ping": {
         "sent": 4,
-        "received": 0,
-        "loss_percent": 100.0,
-        "rtt_min_ms": null,
-        "rtt_avg_ms": null,
-        "rtt_max_ms": null,
-        "error": "Ping failed"
+        "received": 4,
+        "loss_percent": 0.0,
+        "rtt_min_ms": 227.611,
+        "rtt_avg_ms": 227.755,
+        "rtt_max_ms": 228.139,
+        "error": null
       },
       "tcp_443": {
-        "ok": false,
-        "connect_ms": null,
-        "error": "timed out"
+        "ok": true,
+        "connect_ms": 603.26,
+        "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 9.59,
+          "query_ms": 9.01,
           "error": null
         }
       }
