@@ -1,20 +1,20 @@
 {
   "status": "ok",
   "observer": "north-korea-connectivity",
-  "date_utc": "2026-12-14",
+  "date_utc": "2026-12-15",
   "data_status": "partial",
   "connectivity_state": "partial",
   "layers": {
     "dns": {
-      "success_rate": 0.0,
-      "mean_latency_ms": null,
+      "success_rate": 0.4,
+      "mean_latency_ms": 1323.35,
       "probe_count": 5,
       "data_completeness": 0.625
     },
     "tcp": {
-      "success_rate": 0.2667,
-      "probe_count": 15,
-      "data_completeness": 0.625
+      "success_rate": 0.2857,
+      "probe_count": 14,
+      "data_completeness": 0.5833
     },
     "icmp": {
       "success_rate": 0.0,
@@ -34,13 +34,13 @@
   },
   "baseline_30d": {
     "dns_success_rate": {
-      "mean": 0.128183,
-      "stddev": 0.107415,
+      "mean": 0.11866,
+      "stddev": 0.105678,
       "samples": 30
     },
     "tcp_success_rate": {
-      "mean": 0.208613,
-      "stddev": 0.055088,
+      "mean": 0.210097,
+      "stddev": 0.056025,
       "samples": 30
     },
     "icmp_success_rate": {
@@ -71,21 +71,21 @@
   },
   "significance": {
     "sigma_mult": 2.0,
-    "any_significant": false,
+    "any_significant": true,
     "details": {
       "metrics": {
         "dns_success_rate": {
-          "value": 0.0,
-          "mean_30d": 0.128183,
-          "stddev_30d": 0.107415,
-          "zscore": -1.1933,
-          "triggered": false
+          "value": 0.4,
+          "mean_30d": 0.11866,
+          "stddev_30d": 0.105678,
+          "zscore": 2.6622,
+          "triggered": true
         },
         "tcp_success_rate": {
-          "value": 0.2667,
-          "mean_30d": 0.208613,
-          "stddev_30d": 0.055088,
-          "zscore": 1.0544,
+          "value": 0.2857,
+          "mean_30d": 0.210097,
+          "stddev_30d": 0.056025,
+          "zscore": 1.3495,
           "triggered": false
         },
         "icmp_success_rate": {
@@ -124,7 +124,9 @@
           "triggered": false
         }
       },
-      "triggered_metrics": [],
+      "triggered_metrics": [
+        "dns_success_rate"
+      ],
       "state_transition": {
         "previous_state": "partial",
         "current_state": "partial",
@@ -136,14 +138,14 @@
     }
   },
   "diagnostics": {
-    "api_attempts": 30,
+    "api_attempts": 29,
     "retries": 0,
     "http_status": null,
-    "probes_attempted": 30,
-    "probes_succeeded": 4,
-    "probes_failed": 26,
+    "probes_attempted": 29,
+    "probes_succeeded": 6,
+    "probes_failed": 23,
     "timeouts": 6,
-    "duration_s": 60.28,
+    "duration_s": 61.301,
     "budget_s": 60.0,
     "budget_exhausted": true
   }
