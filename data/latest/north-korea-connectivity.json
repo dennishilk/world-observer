@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "observer": "north-korea-connectivity",
-  "date_utc": "2026-12-17",
+  "date_utc": "2026-12-18",
   "data_status": "partial",
   "connectivity_state": "partial",
   "layers": {
@@ -34,8 +34,8 @@
   },
   "baseline_30d": {
     "dns_success_rate": {
-      "mean": 0.126437,
-      "stddev": 0.116914,
+      "mean": 0.121673,
+      "stddev": 0.119038,
       "samples": 30
     },
     "tcp_success_rate": {
@@ -76,9 +76,9 @@
       "metrics": {
         "dns_success_rate": {
           "value": 0.0,
-          "mean_30d": 0.126437,
-          "stddev_30d": 0.116914,
-          "zscore": -1.0815,
+          "mean_30d": 0.121673,
+          "stddev_30d": 0.119038,
+          "zscore": -1.0221,
           "triggered": false
         },
         "tcp_success_rate": {
@@ -142,8 +142,8 @@
     "probes_attempted": 18,
     "probes_succeeded": 2,
     "probes_failed": 16,
-    "timeouts": 4,
-    "duration_s": 68.567,
+    "timeouts": 6,
+    "duration_s": 63.828,
     "budget_s": 60.0,
     "budget_exhausted": true
   }
