@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "observer": "north-korea-connectivity",
-  "date_utc": "2026-12-19",
+  "date_utc": "2026-12-20",
   "data_status": "partial",
   "connectivity_state": "partial",
   "layers": {
@@ -34,13 +34,13 @@
   },
   "baseline_30d": {
     "dns_success_rate": {
-      "mean": 0.121673,
-      "stddev": 0.119038,
+      "mean": 0.115007,
+      "stddev": 0.120061,
       "samples": 30
     },
     "tcp_success_rate": {
-      "mean": 0.213927,
-      "stddev": 0.05593,
+      "mean": 0.215777,
+      "stddev": 0.055251,
       "samples": 30
     },
     "icmp_success_rate": {
@@ -76,16 +76,16 @@
       "metrics": {
         "dns_success_rate": {
           "value": 0.0,
-          "mean_30d": 0.121673,
-          "stddev_30d": 0.119038,
-          "zscore": -1.0221,
+          "mean_30d": 0.115007,
+          "stddev_30d": 0.120061,
+          "zscore": -0.9579,
           "triggered": false
         },
         "tcp_success_rate": {
           "value": 0.2222,
-          "mean_30d": 0.213927,
-          "stddev_30d": 0.05593,
-          "zscore": 0.1479,
+          "mean_30d": 0.215777,
+          "stddev_30d": 0.055251,
+          "zscore": 0.1163,
           "triggered": false
         },
         "icmp_success_rate": {
@@ -143,7 +143,7 @@
     "probes_succeeded": 2,
     "probes_failed": 18,
     "timeouts": 6,
-    "duration_s": 60.526,
+    "duration_s": 60.531,
     "budget_s": 60.0,
     "budget_exhausted": true
   }
