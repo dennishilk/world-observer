@@ -1,29 +1,29 @@
 {
   "status": "ok",
   "observer": "north-korea-connectivity",
-  "date_utc": "2026-12-24",
+  "date_utc": "2026-12-25",
   "data_status": "partial",
   "connectivity_state": "partial",
   "layers": {
     "dns": {
-      "success_rate": 0.25,
-      "mean_latency_ms": 948.89,
-      "probe_count": 4,
-      "data_completeness": 1.0
+      "success_rate": 0.0,
+      "mean_latency_ms": null,
+      "probe_count": 6,
+      "data_completeness": 0.75
     },
     "tcp": {
-      "success_rate": 0.2222,
-      "probe_count": 9,
-      "data_completeness": 0.75
+      "success_rate": 0.25,
+      "probe_count": 16,
+      "data_completeness": 0.6667
     },
     "icmp": {
       "success_rate": 0.0,
-      "probe_count": 4,
-      "data_completeness": 1.0
+      "probe_count": 6,
+      "data_completeness": 0.75
     },
     "tls": {
       "success_rate": 0.0,
-      "probe_count": 3,
+      "probe_count": 6,
       "data_completeness": 0.75
     }
   },
@@ -34,13 +34,13 @@
   },
   "baseline_30d": {
     "dns_success_rate": {
-      "mean": 0.09278,
-      "stddev": 0.123805,
+      "mean": 0.101113,
+      "stddev": 0.12568,
       "samples": 30
     },
     "tcp_success_rate": {
-      "mean": 0.215047,
-      "stddev": 0.055494,
+      "mean": 0.21875,
+      "stddev": 0.052033,
       "samples": 30
     },
     "icmp_success_rate": {
@@ -75,17 +75,17 @@
     "details": {
       "metrics": {
         "dns_success_rate": {
-          "value": 0.25,
-          "mean_30d": 0.09278,
-          "stddev_30d": 0.123805,
-          "zscore": 1.2699,
+          "value": 0.0,
+          "mean_30d": 0.101113,
+          "stddev_30d": 0.12568,
+          "zscore": -0.8045,
           "triggered": false
         },
         "tcp_success_rate": {
-          "value": 0.2222,
-          "mean_30d": 0.215047,
-          "stddev_30d": 0.055494,
-          "zscore": 0.1289,
+          "value": 0.25,
+          "mean_30d": 0.21875,
+          "stddev_30d": 0.052033,
+          "zscore": 0.6006,
           "triggered": false
         },
         "icmp_success_rate": {
@@ -136,14 +136,14 @@
     }
   },
   "diagnostics": {
-    "api_attempts": 20,
+    "api_attempts": 34,
     "retries": 0,
     "http_status": null,
-    "probes_attempted": 20,
-    "probes_succeeded": 3,
-    "probes_failed": 17,
-    "timeouts": 4,
-    "duration_s": 60.425,
+    "probes_attempted": 34,
+    "probes_succeeded": 4,
+    "probes_failed": 30,
+    "timeouts": 9,
+    "duration_s": 65.002,
     "budget_s": 60.0,
     "budget_exhausted": true
   }
