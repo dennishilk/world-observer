@@ -1,30 +1,30 @@
 {
   "status": "ok",
   "observer": "north-korea-connectivity",
-  "date_utc": "2026-12-28",
+  "date_utc": "2026-12-29",
   "data_status": "partial",
-  "connectivity_state": "anomalous",
+  "connectivity_state": "partial",
   "layers": {
     "dns": {
-      "success_rate": 0.4,
-      "mean_latency_ms": 758.37,
-      "probe_count": 5,
-      "data_completeness": 0.625
+      "success_rate": 0.0,
+      "mean_latency_ms": null,
+      "probe_count": 3,
+      "data_completeness": 0.75
     },
     "tcp": {
-      "success_rate": 0.1667,
-      "probe_count": 12,
-      "data_completeness": 0.5
+      "success_rate": 0.25,
+      "probe_count": 8,
+      "data_completeness": 0.6667
     },
     "icmp": {
       "success_rate": 0.0,
-      "probe_count": 5,
-      "data_completeness": 0.625
+      "probe_count": 3,
+      "data_completeness": 0.75
     },
     "tls": {
-      "success_rate": 0.25,
-      "probe_count": 4,
-      "data_completeness": 0.5
+      "success_rate": 0.0,
+      "probe_count": 3,
+      "data_completeness": 0.75
     }
   },
   "time_to_silence": {
@@ -34,13 +34,13 @@
   },
   "baseline_30d": {
     "dns_success_rate": {
-      "mean": 0.10889,
-      "stddev": 0.136269,
+      "mean": 0.115557,
+      "stddev": 0.145165,
       "samples": 30
     },
     "tcp_success_rate": {
-      "mean": 0.214913,
-      "stddev": 0.047839,
+      "mean": 0.21158,
+      "stddev": 0.047598,
       "samples": 30
     },
     "icmp_success_rate": {
@@ -49,8 +49,8 @@
       "samples": 30
     },
     "tls_success_rate": {
-      "mean": 0.019443,
-      "stddev": 0.073541,
+      "mean": 0.027777,
+      "stddev": 0.08425,
       "samples": 30
     },
     "tts_mean_seconds": {
@@ -71,21 +71,21 @@
   },
   "significance": {
     "sigma_mult": 2.0,
-    "any_significant": true,
+    "any_significant": false,
     "details": {
       "metrics": {
         "dns_success_rate": {
-          "value": 0.4,
-          "mean_30d": 0.10889,
-          "stddev_30d": 0.136269,
-          "zscore": 2.1363,
-          "triggered": true
+          "value": 0.0,
+          "mean_30d": 0.115557,
+          "stddev_30d": 0.145165,
+          "zscore": -0.796,
+          "triggered": false
         },
         "tcp_success_rate": {
-          "value": 0.1667,
-          "mean_30d": 0.214913,
-          "stddev_30d": 0.047839,
-          "zscore": -1.0078,
+          "value": 0.25,
+          "mean_30d": 0.21158,
+          "stddev_30d": 0.047598,
+          "zscore": 0.8072,
           "triggered": false
         },
         "icmp_success_rate": {
@@ -96,11 +96,11 @@
           "triggered": false
         },
         "tls_success_rate": {
-          "value": 0.25,
-          "mean_30d": 0.019443,
-          "stddev_30d": 0.073541,
-          "zscore": 3.1351,
-          "triggered": true
+          "value": 0.0,
+          "mean_30d": 0.027777,
+          "stddev_30d": 0.08425,
+          "zscore": -0.3297,
+          "triggered": false
         },
         "tts_mean_seconds": {
           "value": 0.0,
@@ -124,29 +124,26 @@
           "triggered": false
         }
       },
-      "triggered_metrics": [
-        "dns_success_rate",
-        "tls_success_rate"
-      ],
+      "triggered_metrics": [],
       "state_transition": {
         "previous_state": "anomalous",
-        "current_state": "anomalous",
-        "transition": "anomalous->anomalous",
+        "current_state": "partial",
+        "transition": "anomalous->partial",
         "rare": false,
         "known_rare_transition": false,
-        "uncommon_state_today": true
+        "uncommon_state_today": false
       }
     }
   },
   "diagnostics": {
-    "api_attempts": 26,
+    "api_attempts": 17,
     "retries": 0,
     "http_status": null,
-    "probes_attempted": 26,
-    "probes_succeeded": 5,
-    "probes_failed": 21,
+    "probes_attempted": 17,
+    "probes_succeeded": 2,
+    "probes_failed": 15,
     "timeouts": 5,
-    "duration_s": 60.518,
+    "duration_s": 71.426,
     "budget_s": 60.0,
     "budget_exhausted": true
   }

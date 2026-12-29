@@ -1,20 +1,20 @@
 {
   "architecture": "x86_64",
-  "average_30d": 15622.73,
-  "average_365d": 15383.22,
+  "average_30d": 15625.03,
+  "average_365d": 15385.07,
   "averages": {
-    "30d": 15622.73,
-    "365d": 15383.22
+    "30d": 15625.03,
+    "365d": 15385.07
   },
   "category": "technology",
-  "current_package_count": 15663,
+  "current_package_count": 15666,
   "data_status": "ok",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "diagnostics": {
     "api_attempts": 2,
     "compressed_bytes": {
-      "core": 131635,
-      "extra": 9187641
+      "core": 131633,
+      "extra": 9191349
     },
     "fetch_urls": {
       "core": "https://geo.mirror.pkgbuild.com/core/os/x86_64/core.db",
@@ -25,7 +25,7 @@
     "retries": 0
   },
   "distribution": "Arch Linux",
-  "historical_max": 15663,
+  "historical_max": 15666,
   "historical_min": 15121,
   "history": [
     {
@@ -787,9 +787,20 @@
       "date": "2026-12-28",
       "source": "Official Arch Linux repository databases",
       "value": 15663
+    },
+    {
+      "date": "2026-12-29",
+      "source": "Official Arch Linux repository databases",
+      "value": 15666
     }
   ],
-  "observed_changes": [],
+  "observed_changes": [
+    {
+      "delta": 3,
+      "metric": "current_package_count",
+      "unit": "packages"
+    }
+  ],
   "observer": "arch-package-count",
   "repositories": [
     "core",
@@ -797,7 +808,7 @@
   ],
   "repository_counts": {
     "core": 300,
-    "extra": 15363
+    "extra": 15366
   },
   "source": "Official Arch Linux repository databases",
   "source_url": {
@@ -805,8 +816,8 @@
     "extra": "https://geo.mirror.pkgbuild.com/extra/os/x86_64/extra.db"
   },
   "status": "ok",
-  "trend_delta": 0,
-  "trend_delta_percent": 0.0,
-  "trend_direction": "flat",
+  "trend_delta": 3,
+  "trend_delta_percent": 0.02,
+  "trend_direction": "up",
   "unit": "packages"
 }
