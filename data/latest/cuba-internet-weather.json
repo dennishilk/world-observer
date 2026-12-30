@@ -1,6 +1,6 @@
 {
   "observer": "cuba-internet-weather",
-  "timestamp": "2026-12-29T07:06:50.495720+00:00",
+  "timestamp": "2026-12-30T07:07:05.538053+00:00",
   "targets": [
     {
       "name": "Cuba government portal",
@@ -22,7 +22,7 @@
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 311.92,
+          "query_ms": 1558.87,
           "error": null
         }
       }
@@ -34,20 +34,20 @@
         "sent": 4,
         "received": 4,
         "loss_percent": 0.0,
-        "rtt_min_ms": 191.113,
-        "rtt_avg_ms": 191.489,
-        "rtt_max_ms": 191.834,
+        "rtt_min_ms": 226.423,
+        "rtt_avg_ms": 226.509,
+        "rtt_max_ms": 226.694,
         "error": null
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 322.43,
+        "connect_ms": 414.67,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 191.68,
+          "query_ms": 201.76,
           "error": null
         }
       }
@@ -59,20 +59,20 @@
         "sent": 4,
         "received": 4,
         "loss_percent": 0.0,
-        "rtt_min_ms": 158.144,
-        "rtt_avg_ms": 158.23,
-        "rtt_max_ms": 158.44,
+        "rtt_min_ms": 190.27,
+        "rtt_avg_ms": 190.434,
+        "rtt_max_ms": 190.653,
         "error": null
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 515.8,
+        "connect_ms": 398.4,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 162.47,
+          "query_ms": 193.65,
           "error": null
         }
       }
@@ -91,13 +91,13 @@
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 359.44,
+        "connect_ms": 179.29,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 8.38,
+          "query_ms": 9.1,
           "error": null
         }
       }
@@ -109,20 +109,20 @@
         "sent": 4,
         "received": 4,
         "loss_percent": 0.0,
-        "rtt_min_ms": 158.197,
-        "rtt_avg_ms": 158.358,
-        "rtt_max_ms": 158.484,
+        "rtt_min_ms": 190.256,
+        "rtt_avg_ms": 190.455,
+        "rtt_max_ms": 190.543,
         "error": null
       },
       "tcp_443": {
         "ok": true,
-        "connect_ms": 793.3,
+        "connect_ms": 589.05,
         "error": null
       },
       "dns": {
         "a": {
           "status": "answer",
-          "query_ms": 321.38,
+          "query_ms": 201.76,
           "error": null
         }
       }
@@ -132,23 +132,23 @@
       "host": "www.radiohc.cu",
       "ping": {
         "sent": 4,
-        "received": 0,
-        "loss_percent": 100.0,
-        "rtt_min_ms": null,
-        "rtt_avg_ms": null,
-        "rtt_max_ms": null,
-        "error": "Ping failed"
+        "received": 4,
+        "loss_percent": 0.0,
+        "rtt_min_ms": 218.846,
+        "rtt_avg_ms": 219.003,
+        "rtt_max_ms": 219.342,
+        "error": null
       },
       "tcp_443": {
-        "ok": false,
-        "connect_ms": null,
-        "error": "[Errno -2] Name or service not known"
+        "ok": true,
+        "connect_ms": 796.65,
+        "error": null
       },
       "dns": {
         "a": {
-          "status": "nxdomain",
-          "query_ms": null,
-          "error": "[Errno -2] Name or service not known"
+          "status": "answer",
+          "query_ms": 8.51,
+          "error": null
         }
       }
     }
