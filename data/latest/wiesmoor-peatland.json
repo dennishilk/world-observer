@@ -1,6 +1,6 @@
 {
   "category": "environment",
-  "collected_at_utc": "2026-12-31T07:09:51Z",
+  "collected_at_utc": "2027-01-01T07:09:38Z",
   "copernicus_soil_water": {
     "data_status": "unavailable",
     "file_naming_convention": "c_gls_SWI1km_YYYYMMDD1200_CEURO_SCATSAR_VX.Y.X.nc",
@@ -58,17 +58,18 @@
     "variable_meaning": "SWI_002 means T=2"
   },
   "data_status": "partial",
-  "date": "2026-12-31",
-  "date_utc": "2026-12-31",
+  "date": "2027-01-01",
+  "date_utc": "2027-01-01",
   "diagnostics": {
     "adapter_errors": [
+      "HTTP request failed for https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/2027/: HTTP Error 404: Not Found",
       "Live Copernicus SWI discovery/download is not enabled: anonymous CDSE product discovery was not verified in this environment, and the adapter must not guess OData collection identifiers or file paths."
     ],
-    "api_attempts": 5,
+    "api_attempts": 6,
     "http_status": {
       "copernicus_swi": null,
       "dwd": 200,
-      "dwd_soil_moisture": 200,
+      "dwd_soil_moisture": 404,
       "nlwkn_groundwater": 200
     },
     "live_adapters_enabled": [
@@ -79,7 +80,7 @@
     "metadata_adapters": [
       "copernicus_clms_swi_europe_1km_daily_v2"
     ],
-    "retries": 0
+    "retries": 2
   },
   "display_name": "Wiesmoor Peatland Observer",
   "groundwater_proxy": {
@@ -89,15 +90,15 @@
     "nearest_station": {
       "data_status": "ok",
       "distance_km": 12.01,
-      "latest_date": "31.12.2026",
-      "latest_value": 3.72,
+      "latest_date": "01.01.2027",
+      "latest_value": 3.7,
       "latest_value_unit": "m",
       "latitude": 53.308712851665724,
       "longitude": 7.739583352396522,
       "source_url": "https://www.grundwasserstandonline.nlwkn.niedersachsen.de/",
       "station_id": "9850631",
       "station_name": "Remels",
-      "status_category": "normal"
+      "status_category": "low"
     },
     "regional_status_summary": "mixed_source_native_status",
     "selection_method": "Fetch official NLWKN Grundwasserstandonline public station metadata, parse station coordinates and current values when present, then select the nearest suitable stations to Wiesmoor (53.4167, 7.7333) by haversine distance; prefer stations with live value/date/status metadata but never fabricate missing values.",
@@ -112,21 +113,21 @@
       {
         "data_status": "ok",
         "distance_km": 12.01,
-        "latest_date": "31.12.2026",
-        "latest_value": 3.72,
+        "latest_date": "01.01.2027",
+        "latest_value": 3.7,
         "latest_value_unit": "m",
         "latitude": 53.308712851665724,
         "longitude": 7.739583352396522,
         "source_url": "https://www.grundwasserstandonline.nlwkn.niedersachsen.de/",
         "station_id": "9850631",
         "station_name": "Remels",
-        "status_category": "normal"
+        "status_category": "low"
       },
       {
         "data_status": "ok",
         "distance_km": 12.3,
-        "latest_date": "31.12.2026",
-        "latest_value": 0.85,
+        "latest_date": "01.01.2027",
+        "latest_value": 0.87,
         "latest_value_unit": "m",
         "latitude": 53.50290852872384,
         "longitude": 7.616982588807925,
@@ -138,8 +139,8 @@
       {
         "data_status": "ok",
         "distance_km": 17.68,
-        "latest_date": "31.12.2026",
-        "latest_value": 0.75,
+        "latest_date": "01.01.2027",
+        "latest_value": 0.74,
         "latest_value_unit": "m",
         "latitude": 53.55419782828839,
         "longitude": 7.867499351844094,
@@ -237,28 +238,26 @@
         "valid": false
       },
       "regional_soil_water": {
-        "class": "normal",
-        "direction": "normal",
-        "latest_value": 103.30000000000001,
-        "strength": "moderate",
-        "unit": "‰ nFK",
-        "valid": true
+        "class": "unavailable",
+        "direction": null,
+        "latest_value": null,
+        "strength": "unavailable",
+        "valid": false
       },
       "weather_pressure": {
         "class": "wet",
         "direction": "wet",
-        "dry_days_30d": 14,
+        "dry_days_30d": 13,
         "dry_days_7d": 1,
-        "rainfall_30d_mm": 105.4,
-        "rainfall_7d_mm": 23.8,
+        "rainfall_30d_mm": 116.3,
+        "rainfall_7d_mm": 29.6,
         "strength": "moderate",
         "valid": true
       }
     },
     "confidence": "low",
     "contributing_proxy_groups": [
-      "weather_pressure",
-      "regional_soil_water"
+      "weather_pressure"
     ],
     "do_not_interpret_as": [
       "in-situ peat water-table measurement",
@@ -296,23 +295,19 @@
       }
     },
     "unavailable_proxy_groups": [
+      "regional_soil_water",
       "groundwater_proxy"
     ],
-    "value": "normal"
+    "value": "unavailable"
   },
-  "primary_metric_value": "normal",
+  "primary_metric_value": "unavailable",
   "regional_soil_water": {
     "dataset": "Daily grids of mean soil moisture under grass for Germany, Version v1.0",
     "dataset_id": "urn:wmo:md:de-dwd-cdc:25285481-9c88-4304-a90a-26fff84a9a84",
-    "grid_cell": {
-      "latitude": null,
-      "longitude": null,
-      "x": 3415915.0,
-      "y": 5921001.0
-    },
+    "grid_cell": null,
     "label": "regional DWD gridded soil-moisture condition",
-    "latest_date": "2026-12-29",
-    "latest_value": 103.30000000000001,
+    "latest_date": null,
+    "latest_value": null,
     "limitations": [
       "Regional gridded model product, not an in-situ peat water-table sensor.",
       "DWD AMBAV soil moisture under grass preserves source-native ‰ nFK semantics and is not converted to water-table depth."
@@ -323,14 +318,12 @@
       "dataset_id": "urn:wmo:md:de-dwd-cdc:25285481-9c88-4304-a90a-26fff84a9a84",
       "description_url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/DESCRIPTION_grids_germany_daily_soil_moisture_grass_en.pdf",
       "name": "Deutscher Wetterdienst (DWD) Climate Data Center",
-      "observation_date": "2026-12-29",
-      "selected_file_url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/2026/grids_germany_daily_soil_moisture_grass_2026_0-60_v1.nc",
-      "source_url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/2026/grids_germany_daily_soil_moisture_grass_2026_0-60_v1.nc",
-      "status": "live_adapter",
+      "note": "DWD soil-moisture adapter failed gracefully; no soil-moisture values were fabricated.",
+      "status": "temporarily_unavailable",
       "url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/"
     },
     "spatial_resolution_km": 1,
-    "status": "ok",
+    "status": "unavailable",
     "temporal_resolution": "daily",
     "trend": "unavailable",
     "unit": "‰ nFK",
@@ -363,10 +356,8 @@
       "dataset_id": "urn:wmo:md:de-dwd-cdc:25285481-9c88-4304-a90a-26fff84a9a84",
       "description_url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/DESCRIPTION_grids_germany_daily_soil_moisture_grass_en.pdf",
       "name": "Deutscher Wetterdienst (DWD) Climate Data Center",
-      "observation_date": "2026-12-29",
-      "selected_file_url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/2026/grids_germany_daily_soil_moisture_grass_2026_0-60_v1.nc",
-      "source_url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/2026/grids_germany_daily_soil_moisture_grass_2026_0-60_v1.nc",
-      "status": "live_adapter",
+      "note": "DWD soil-moisture adapter failed gracefully; no soil-moisture values were fabricated.",
+      "status": "temporarily_unavailable",
       "url": "https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/"
     },
     {
@@ -382,7 +373,7 @@
     {
       "dataset": "Recent daily climate observations Germany (KL), daily precipitation RSK and daily mean temperature TMK",
       "name": "Deutscher Wetterdienst (DWD) Climate Data Center",
-      "observation_date": "2026-12-29",
+      "observation_date": "2026-12-30",
       "selected_station_zip_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/tageswerte_KL_05640_akt.zip",
       "station_description_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/KL_Tageswerte_Beschreibung_Stationen.txt",
       "status": "live_adapter",
@@ -405,17 +396,17 @@
       "valid_temperature_days_7d": 7
     },
     "data_status": "ok",
-    "dry_days_30d": 14,
+    "dry_days_30d": 13,
     "dry_days_7d": 1,
     "label": "weather pressure",
-    "latest_date": "2026-12-29",
-    "latest_precipitation_mm": 6.3,
-    "rainfall_30d_mm": 105.4,
-    "rainfall_7d_mm": 23.8,
+    "latest_date": "2026-12-30",
+    "latest_precipitation_mm": 10.9,
+    "rainfall_30d_mm": 116.3,
+    "rainfall_7d_mm": 29.6,
     "source": {
       "dataset": "Recent daily climate observations Germany (KL), daily precipitation RSK and daily mean temperature TMK",
       "name": "Deutscher Wetterdienst (DWD) Climate Data Center",
-      "observation_date": "2026-12-29",
+      "observation_date": "2026-12-30",
       "selected_station_zip_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/tageswerte_KL_05640_akt.zip",
       "station_description_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/KL_Tageswerte_Beschreibung_Stationen.txt",
       "status": "live_adapter",
@@ -429,9 +420,9 @@
       "station_id": "05640",
       "station_name": "Wittmundhafen"
     },
-    "temperature_c": 7.3,
+    "temperature_c": 7.6,
     "temperature_label": "latest valid daily mean temperature (TMK), not an instantaneous/current temperature",
-    "temperature_mean_30d_c": 6.0,
-    "temperature_mean_7d_c": 8.2
+    "temperature_mean_30d_c": 6.1,
+    "temperature_mean_7d_c": 8.3
   }
 }
