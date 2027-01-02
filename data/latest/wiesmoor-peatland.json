@@ -1,6 +1,6 @@
 {
   "category": "environment",
-  "collected_at_utc": "2027-01-01T07:09:38Z",
+  "collected_at_utc": "2027-01-02T07:09:45Z",
   "copernicus_soil_water": {
     "data_status": "unavailable",
     "file_naming_convention": "c_gls_SWI1km_YYYYMMDD1200_CEURO_SCATSAR_VX.Y.X.nc",
@@ -58,8 +58,8 @@
     "variable_meaning": "SWI_002 means T=2"
   },
   "data_status": "partial",
-  "date": "2027-01-01",
-  "date_utc": "2027-01-01",
+  "date": "2027-01-02",
+  "date_utc": "2027-01-02",
   "diagnostics": {
     "adapter_errors": [
       "HTTP request failed for https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/grass/2027/: HTTP Error 404: Not Found",
@@ -90,8 +90,8 @@
     "nearest_station": {
       "data_status": "ok",
       "distance_km": 12.01,
-      "latest_date": "01.01.2027",
-      "latest_value": 3.7,
+      "latest_date": "02.01.2027",
+      "latest_value": 3.68,
       "latest_value_unit": "m",
       "latitude": 53.308712851665724,
       "longitude": 7.739583352396522,
@@ -113,8 +113,8 @@
       {
         "data_status": "ok",
         "distance_km": 12.01,
-        "latest_date": "01.01.2027",
-        "latest_value": 3.7,
+        "latest_date": "02.01.2027",
+        "latest_value": 3.68,
         "latest_value_unit": "m",
         "latitude": 53.308712851665724,
         "longitude": 7.739583352396522,
@@ -126,8 +126,8 @@
       {
         "data_status": "ok",
         "distance_km": 12.3,
-        "latest_date": "01.01.2027",
-        "latest_value": 0.87,
+        "latest_date": "02.01.2027",
+        "latest_value": 0.86,
         "latest_value_unit": "m",
         "latitude": 53.50290852872384,
         "longitude": 7.616982588807925,
@@ -139,8 +139,8 @@
       {
         "data_status": "ok",
         "distance_km": 17.68,
-        "latest_date": "01.01.2027",
-        "latest_value": 0.74,
+        "latest_date": "02.01.2027",
+        "latest_value": 0.73,
         "latest_value_unit": "m",
         "latitude": 53.55419782828839,
         "longitude": 7.867499351844094,
@@ -245,13 +245,13 @@
         "valid": false
       },
       "weather_pressure": {
-        "class": "wet",
+        "class": "very_wet",
         "direction": "wet",
-        "dry_days_30d": 13,
+        "dry_days_30d": 12,
         "dry_days_7d": 1,
-        "rainfall_30d_mm": 116.3,
-        "rainfall_7d_mm": 29.6,
-        "strength": "moderate",
+        "rainfall_30d_mm": 122.1,
+        "rainfall_7d_mm": 33.9,
+        "strength": "strong",
         "valid": true
       }
     },
@@ -373,7 +373,7 @@
     {
       "dataset": "Recent daily climate observations Germany (KL), daily precipitation RSK and daily mean temperature TMK",
       "name": "Deutscher Wetterdienst (DWD) Climate Data Center",
-      "observation_date": "2026-12-30",
+      "observation_date": "2026-12-31",
       "selected_station_zip_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/tageswerte_KL_05640_akt.zip",
       "station_description_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/KL_Tageswerte_Beschreibung_Stationen.txt",
       "status": "live_adapter",
@@ -396,17 +396,17 @@
       "valid_temperature_days_7d": 7
     },
     "data_status": "ok",
-    "dry_days_30d": 13,
+    "dry_days_30d": 12,
     "dry_days_7d": 1,
     "label": "weather pressure",
-    "latest_date": "2026-12-30",
-    "latest_precipitation_mm": 10.9,
-    "rainfall_30d_mm": 116.3,
-    "rainfall_7d_mm": 29.6,
+    "latest_date": "2026-12-31",
+    "latest_precipitation_mm": 6.2,
+    "rainfall_30d_mm": 122.1,
+    "rainfall_7d_mm": 33.9,
     "source": {
       "dataset": "Recent daily climate observations Germany (KL), daily precipitation RSK and daily mean temperature TMK",
       "name": "Deutscher Wetterdienst (DWD) Climate Data Center",
-      "observation_date": "2026-12-30",
+      "observation_date": "2026-12-31",
       "selected_station_zip_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/tageswerte_KL_05640_akt.zip",
       "station_description_url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/recent/KL_Tageswerte_Beschreibung_Stationen.txt",
       "status": "live_adapter",
@@ -420,9 +420,9 @@
       "station_id": "05640",
       "station_name": "Wittmundhafen"
     },
-    "temperature_c": 7.6,
+    "temperature_c": 4.8,
     "temperature_label": "latest valid daily mean temperature (TMK), not an instantaneous/current temperature",
     "temperature_mean_30d_c": 6.1,
-    "temperature_mean_7d_c": 8.3
+    "temperature_mean_7d_c": 7.7
   }
 }

@@ -1,13 +1,13 @@
 {
   "availability": "instock",
-  "average_30d": 837.67,
-  "average_365d": 442.35,
+  "average_30d": 822.87,
+  "average_365d": 443.07,
   "category": "society",
   "currency": "EUR",
   "current_price": 555.0,
   "data_status": "ok",
-  "date": "2027-01-01",
-  "date_utc": "2027-01-01",
+  "date": "2027-01-02",
+  "date_utc": "2027-01-02",
   "description": "Tracks the retail price development of a representative 500 g loose East Frisian black tea product over time. The observer is descriptive only and does not rate brands or product quality.",
   "diagnostics": {
     "api_attempts": 1,
@@ -17,7 +17,7 @@
     "currency": "EUR",
     "ean": "4008837201054",
     "fetch_url": "https://www.combi.de/buenting_tee_gruenpack_1101010007.html",
-    "fetched_at_utc": "2027-01-01T07:07:15.289710+00:00",
+    "fetched_at_utc": "2027-01-02T07:07:02.711074+00:00",
     "http_status": 200,
     "meta_fields_present": [
       "product:availability",
@@ -820,6 +820,11 @@
     },
     {
       "date": "2027-01-01",
+      "source": "combi_product_meta",
+      "value": 555.0
+    },
+    {
+      "date": "2027-01-02",
       "source": "combi_product_meta",
       "value": 555.0
     }
